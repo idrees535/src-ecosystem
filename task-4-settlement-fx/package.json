@@ -1,0 +1,29 @@
+{
+  "name": "task-4-settlement-fx",
+  "version": "1.0.0",
+  "description": "Settlement & FX Simulation - DEX and Ripple integration",
+  "main": "src/services/settlement-orchestrator.js",
+  "scripts": {
+    "lifecycle": "node scripts/trade-lifecycle.js",
+    "fx-demo": "node scripts/fx-settlement-demo.js",
+    "ripple-server": "node src/services/ripple-service.js"
+  },
+  "keywords": [
+    "settlement",
+    "fx",
+    "dex",
+    "ripple",
+    "uniswap",
+    "trade-finance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.8.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {}
+}
+

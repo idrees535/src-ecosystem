@@ -1,0 +1,28 @@
+{
+  "name": "task-3-wallet-mpc",
+  "version": "1.0.0",
+  "description": "Wallet & MPC Automation - Automated workflows with MPC wallet",
+  "main": "src/services/automation-service.js",
+  "scripts": {
+    "start": "node src/services/automation-service.js",
+    "demo": "node scripts/demo-flow.js",
+    "setup-mpc": "node scripts/setup-mpc.js",
+    "integration": "node scripts/integration-demo.js"
+  },
+  "keywords": [
+    "mpc",
+    "wallet",
+    "automation",
+    "blockchain",
+    "trade-finance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.8.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {}
+}
+

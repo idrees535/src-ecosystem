@@ -1,0 +1,28 @@
+{
+  "name": "xdc-subnet-setup",
+  "version": "1.0.0",
+  "description": "XDC Subnet Chain Setup and Network Architecture",
+  "main": "scripts/deploy-contracts.js",
+  "scripts": {
+    "setup": "./scripts/setup.sh",
+    "deploy": "node scripts/deploy-contracts.js",
+    "test-chain": "node scripts/test-chain.js",
+    "compile": "hardhat compile"
+  },
+  "keywords": [
+    "xdc",
+    "subnet",
+    "blockchain",
+    "l2"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.8.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
+

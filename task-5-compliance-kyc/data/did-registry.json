@@ -1,0 +1,97 @@
+{
+  "didDocuments": [
+    {
+      "did": "did:example:wallet1",
+      "walletAddress": "0xDAeF06C0f7824467d497612F1B0F81FECc47AeAe",
+      "kyc": {
+        "status": true,
+        "verified": true,
+        "verifiedAt": "2025-01-01T00:00:00Z",
+        "level": "tier1",
+        "expiresAt": "2026-01-01T00:00:00Z"
+      },
+      "kyb": {
+        "status": true,
+        "verified": true,
+        "verifiedAt": "2025-01-01T00:00:00Z",
+        "entityType": "corporation",
+        "expiresAt": "2026-01-01T00:00:00Z"
+      },
+      "metadata": {
+        "name": "Verified Exporter",
+        "country": "US",
+        "jurisdiction": "US"
+      }
+    },
+    {
+      "did": "did:example:wallet2",
+      "walletAddress": "0x53BbA67e44Aa6A8b3145b1c7fcfdb1D42a3c726a",
+      "kyc": {
+        "status": true,
+        "verified": true,
+        "verifiedAt": "2025-01-01T00:00:00Z",
+        "level": "tier2",
+        "expiresAt": "2026-01-01T00:00:00Z"
+      },
+      "kyb": {
+        "status": true,
+        "verified": true,
+        "verifiedAt": "2025-01-01T00:00:00Z",
+        "entityType": "financial_institution",
+        "expiresAt": "2026-01-01T00:00:00Z"
+      },
+      "metadata": {
+        "name": "Verified Financier",
+        "country": "UK",
+        "jurisdiction": "UK"
+      }
+    },
+    {
+      "did": "did:example:wallet3",
+      "walletAddress": "0xEBa385aF942f897266Dbd1cDCEF095D761fCb175",
+      "kyc": {
+        "status": false,
+        "verified": false,
+        "verifiedAt": null,
+        "level": null,
+        "expiresAt": null
+      },
+      "kyb": {
+        "status": false,
+        "verified": false,
+        "verifiedAt": null,
+        "entityType": null,
+        "expiresAt": null
+      },
+      "metadata": {
+        "name": "Unverified User",
+        "country": "Unknown",
+        "jurisdiction": "Unknown"
+      }
+    },
+    {
+      "did": "did:example:wallet4",
+      "walletAddress": "0xExporter1234567890123456789012345678901234",
+      "kyc": {
+        "status": true,
+        "verified": true,
+        "verifiedAt": "2025-01-01T00:00:00Z",
+        "level": "tier1",
+        "expiresAt": "2026-01-01T00:00:00Z"
+      },
+      "kyb": {
+        "status": false,
+        "verified": false,
+        "verifiedAt": null,
+        "entityType": null,
+        "expiresAt": null
+      },
+      "metadata": {
+        "name": "Individual Exporter",
+        "country": "CA",
+        "jurisdiction": "CA"
+      }
+    }
+  ]
+}
+
